@@ -1,16 +1,19 @@
-## Hi there 👋
+ # Hi, I'm Karthik 👋
 
-<!--
-**Karthik5240/Karthik5240** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 2nd Year B.Tech CSE Student – St. Peter's Engineering College  
+💻 Learning C, Python, Java ,Git & GitHub  
+📊 Interested in Data Analytics and Software Projects  
 
-Here are some ideas to get you started:
+## Skills
+- C Programming
+- Python Basics
+- Java 
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects I'm Working On
+- Restaurant Billing System (Python)
+- Plagarism Detector
+- Python Practice Programs
+
+## Goal
+To become a skilled software developer before graduation.
